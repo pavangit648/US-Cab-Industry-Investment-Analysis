@@ -1,0 +1,6 @@
+﻿.ipynb_checkpoints/
+Case_Study_Instructions.docx
+__pycache__/
+*.py[cod]
+.venv/
+venv/
